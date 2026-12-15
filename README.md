@@ -5,7 +5,7 @@ I'm a software engineering student at **SoftUni** in Bulgaria with a strong pass
 ---
 
 ### 🌱 What I'm Currently Learning
-* 💻 Programming fundamentals, algorithms, and clean code at **SoftUni**
+* 💻 OOP, PostgreSQL, ORMs, and algorithms at **SoftUni**
 * 🤖 Taking my first steps toward **hardware, electronics, and robotics**
 
 ### 🧰 Current Toolkit
