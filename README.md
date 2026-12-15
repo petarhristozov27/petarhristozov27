@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi there, I'm Petar 👋
 
-<!--
-**petarhristozov27/petarhristozov27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineering student at SoftUni in Bulgaria with a strong passion for technology. Right now, I'm building my foundation in object-oriented programming (OOP) with Python and problem-solving, with the long-term goal of studying Mechatronics Engineering in Denmark.
+🌱 What I'm Currently Learning
 
-Here are some ideas to get you started:
+💻 Programming fundamentals, algorithms, and clean code at SoftUni
+🤖 Taking my first steps toward hardware, electronics, and robotics
+🧰 Current Toolkit
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Learning & Using: Python, PyCharm, GitHub
+📂 What You'll Find Here
+
+SoftUni exercises and problem-solving solutions
+📫 Connect With Me
+
+Email: peter.hristozov27@gmail.com
