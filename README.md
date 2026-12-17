@@ -12,7 +12,7 @@ I'm a software engineering student at **SoftUni** in Bulgaria with a strong pass
 * **Learning & Using:** Python, PyCharm, GitHub
 
 ### 📂 What You'll Find Here
-* SoftUni exercises and problem-solving solutions
+* SoftUni exercises, problem-solving solutions and other projects
 
 ### 📫 Connect With Me
 * **Email:** peter.hristozov27@gmail.com
